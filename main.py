@@ -44,7 +44,7 @@ CNAES_categorias_alt = {'Todos':['01', '02', '03', '05', '06', '07', '08', '09',
 'Artes, Cultura e Esportes, Hospedagem, Viagens e Turismo ':['90','91','92','93','55','79'],
 'Serviços para Edifícios, Paisagismo, Vigilância, Segurança e Domésticos':['80', '81', '97'],
 'Serviços Locação/Agenciamento de Mão-de-Obra, de Escritório, de Apoio Administrativo e afins': [ '82','78'],
-'Mídia Audiovisual e Impressa; Serviços de informação':['58, 59', '60', '63'],
+'Mídia Audiovisual e Impressa; Serviços de informação':['58', '59', '60', '63'],
 'Publicidade e Promoção de Vendas': ['73'],
 'Consultoria, Contabilidade e Direito e afins': ['69', '70'],
 'Engenharia, Arquitetura, Design, Veterinária, Testes e Análises Técnicas, Fotografia e Afins': ['71', '74', '75'],
@@ -186,6 +186,7 @@ with st.container(border=True):
 
 with st.container(border=True):  
   st.plotly_chart(fig3, use_container_width=True)
+
 
 
 
