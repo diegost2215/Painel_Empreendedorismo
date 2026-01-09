@@ -12,7 +12,7 @@ mypallete = list(px.colors.qualitative.Antique) + list(px.colors.qualitative.T10
 
 st.set_page_config(layout ="wide", page_title='Painel do Empreendedorismo',)
 ano_atual = 2025
-data_atualizacao = 'outubro-2025'
+data_atualizacao = 'dezembro-2025'
 
 populacoes_censo = {'Itajaí':264054, 'Balneário Camboriu':139155,'Blumenau':385558, 'Brusque':141385, 'Navegantes':86401, 'Joinville':616317,
                     'Florianópolis':537211, 'São José':270299, 'Chapecó':254785, 'Palhoça':222598, 'Criciúma':214493, 'Jaraguá do Sul':182660,
@@ -56,7 +56,7 @@ def load_data():
   CNAE_LIST.set_index('Código', inplace=True)
   Cnae_desc = CNAE_LIST['Descrição'].to_dict()
 
-  data = pd.read_parquet('Arquivos/data_cr.parquet')
+  data = pd.read_parquet('Arquivos/data_painel.parquet')
   municipios_de_interesse = {'8161':'Itajaí', '8039':'Balneário Camboriu','8047':'Blumenau', '8055':'Brusque', '8221':'Navegantes', '8179':'Joinville',
                            '8105':'Florianópolis', '8327':'São José', '8081':'Chapecó', '8233':'Palhoça', '8089':'Criciúma', '8175':'Jaraguá do Sul',
                            '8183':'Lages'  }
@@ -98,7 +98,7 @@ data, geodata, fig3 = load_data()
 
 col0A,  col0B = st.columns([0.85,0.15])
 with col0A:
-   st.header('Painel do Empreendedorismo - Itajaí - Em Desenvolvimento-Revisar')
+   st.header('Painel do Empreendedorismo - Itajaí - Em Desenvolvimento')
    #st.image(image='banner3 - Copia.png')
 with col0B:
   st.caption('')
@@ -186,6 +186,7 @@ with st.container(border=True):
 
 with st.container(border=True):  
   st.plotly_chart(fig3, use_container_width=True)
+
 
 
 
