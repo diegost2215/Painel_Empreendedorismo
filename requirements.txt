@@ -1,3 +1,4 @@
 pandas
-streamlit
+streamlit==1.52
 plotly
+
