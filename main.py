@@ -199,8 +199,7 @@ with st.container(border=True):
 with st.container(border=True):
   st.plotly_chart(fig3, use_container_width=True)
 
-with st.container(border=True):
-  text_observations = '''
+text_observations = '''
       Os dados Relativos ao número e tipos de empreendimentos foram extraídos do Cadastro Nacional de Pessoas Jurídicas (CNPJ);
       Os dados mapeados foram obtidos com base em estimativas usando dados do Censo e do CNPJ;
       Os dados não contemplam a totalidade dos empreendimentos, em especial na zonas não urbanizadas;
