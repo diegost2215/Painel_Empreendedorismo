@@ -188,7 +188,6 @@ with st.container(border=True):
                        value = min(len(geodata_f_cnae), 50),
                        max_value = len(geodata_f_cnae), 
                        step=1,
-                       format ="compact",
                        width = 500)
 
   fig2C = px.scatter_map(geodata_f_cnae.head(n_mapear), lat="Latitude", lon="Longitude", zoom=13, center= {'lat':-26.91, 'lon':-48.67},
