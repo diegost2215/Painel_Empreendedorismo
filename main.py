@@ -208,5 +208,5 @@ with st.container(border=True):
       '''
 
 
-  with st.expander("Observações:", expanded=False, type="default", width="stretch"):
-    st.text(text_observations)
+with st.expander("Observações:", expanded=False):
+  st.text(text_observations)
