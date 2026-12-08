@@ -185,8 +185,8 @@ with st.container(border=True):
 
   geodata_f_cnae = deepcopy(geodata[(geodata['Grupo CNAE'].isin(CNAES_categorias_alt[Cnaes_selecionados]))].reset_index())
   n_mapear = st.slider(f"Selecione n° de resultados a mapear (máx = {len(geodata_f_cnae)}):",
-                       value = (min(len(geodata_f_cnae), 50),
-                       len(geodata_f_cnae)),
+                       value = min(len(geodata_f_cnae), 50),
+                       max_value = len(geodata_f_cnae)),
                        step=1,
                        format ="compact",
                        width = 500)
